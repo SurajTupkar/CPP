@@ -1,14 +1,15 @@
 // Question 3 : Find the maximum and minimum in a single traversal.
 
 #include "iostream"
+#include "Vector"
 using namespace std;
 
 
-void min_max_element(int arr[],int size)
+void min_max_element(const vector<int>&arr)
 {
     int min = INT_MAX;
     int max = INT_MIN;
-    for(int i=0; i<size; i++)
+    for(int i=0; i<arr.size(); i++)
     {
         if(arr[i]>max)
         {
@@ -30,13 +31,13 @@ int main()
     cin>>n;
     int elements;
     cout<<"Enter Elements to store in array:";
-    int arr[n];
+    vector<int>arr(n);
     for(int i=0;i<n;i++)
     {
         cin>>elements;
         arr[i] = elements;
     }
-    min_max_element(arr,n);
+    min_max_element(arr);
 
     return 0;
 }
