@@ -1,4 +1,4 @@
-// Questions 2 : Find the smallest element in an array.
+// Questions 2 : Find the smallest (Min_element) in an array.
 
 #include "iostream"
 using namespace std;
