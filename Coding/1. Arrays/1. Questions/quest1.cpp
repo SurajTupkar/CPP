@@ -4,7 +4,7 @@
 using namespace std;
 
 
-int max_element(int arr[],int size)
+int find_max(int arr[],int size)
 {
     int max = INT_MIN;
     for(int i=0;i<size;i++)
@@ -33,7 +33,7 @@ int main()
         arr[i] = elements; 
     }
 
-    cout<<"Max Element in an array:"<<max_element(arr,n);
+    cout<<"Max Element in an array:"<<find_max(arr,n);
 
   
 
