@@ -12,7 +12,9 @@ Question 5:
     Find the index of a given element
 Question 6: 
     Reverse an array
-         1. Swap
+         1. Swap using 
+            -> while loop
+            -> for   loop
 */
 
 
@@ -103,6 +105,39 @@ int search_key(vector<int>arr,int key)
     return -1;
 }
 
+void reverse_1(vector<int>&arr)
+{
+    int start = 0;
+    int end   = arr.size()-1;
+    while(start<end)
+    {
+       // swap(arr[start],arr[end])
+       int temp   = arr[start];
+       arr[start] = arr[end];
+       arr[end]   = temp;
+        start++;
+        end--;
+    }
+
+
+    for(int i=0; i<arr.size();i++)
+    {
+        cout<<arr[i]<<" ";
+    }
+}
+
+void reverse_2(vector<int>arr)
+{
+    for(int i=0, j=arr.size()-1;i<j;i++,j--)
+    {
+        swap(arr[i],arr[j]);
+    }
+    for(int i=0; i<arr.size();i++)
+    {
+        cout<<arr[i]<<" ";
+    }
+}
+
 int main()
 {
     int n;
@@ -134,5 +169,9 @@ int main()
         cout<<"Key is found at index:"<<result<<endl;
     }
 
+    reverse_1(arr);
+    cout<<endl;
+    vector<int>arr1 = {6,7,8,9,0};
+    reverse_2(arr1);
     return 0;
 }
