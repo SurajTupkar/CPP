@@ -67,6 +67,42 @@ void find_min_max(vector<int>arr)
     cout<<"min_element:"<<min<<endl;
 }
 
+void sum_avg_even_odd(vector<int> arr)
+{
+    float sum = 0;
+    int even = 0;
+    int odd = 0;
+    for(int i=0;i<arr.size();i++)
+    {
+        sum+=arr[i];
+        if(arr[i]%2==0)
+        {
+            even++;
+        }
+        else
+        {
+            odd++;
+        }
+    }
+
+    cout<<"Sum:"<<sum<<endl;
+    cout<<"Even:"<<even<<endl;
+    cout<<"Odd:"<<odd<<endl;
+    cout<<"Avg:"<<sum/arr.size()<<endl;
+}
+
+int search_key(vector<int>arr,int key)
+{
+    for(int i=0;i<arr.size();i++)
+    {
+        if(arr[i]==key)
+        {
+            return i;
+        }
+    }
+    return -1;
+}
+
 int main()
 {
     int n;
@@ -84,6 +120,19 @@ int main()
     cout<<"max_element in an array:"<<find_max(arr)<<endl;
     cout<<"min_element in an array:"<<find_min(arr)<<endl;
     find_min_max(arr);
+    sum_avg_even_odd(arr);
+    int key;
+    cout<<"Enter a key to find in an array:";
+    cin>>key;
+    int result = search_key(arr,key);
+    if(result == -1)
+    {
+        cout<<"Key is not found";
+    }
+    else
+    {
+        cout<<"Key is found at index:"<<result<<endl;
+    }
 
     return 0;
 }
