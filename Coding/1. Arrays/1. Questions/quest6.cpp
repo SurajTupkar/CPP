@@ -1,6 +1,6 @@
 /*
-3. Reverse an array
-        -> 2. Swap
+Question : 6 Reverse an array
+        -> 1. Swap
 */
 
 #include "iostream"
