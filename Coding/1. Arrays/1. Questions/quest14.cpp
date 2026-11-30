@@ -5,7 +5,7 @@
 using namespace std;
 
 
-void sort_0_1(vector<int>&arr)
+void sort_0(vector<int>&arr)
 {
     int j = 0 ;
     for(int i=0;i<arr.size();i++)
@@ -28,7 +28,7 @@ int main()
 {
 
     vector<int>arr = {0,1,0,0,3};
-    sort_0_1(arr);
+    sort_0(arr);
 
 
 
