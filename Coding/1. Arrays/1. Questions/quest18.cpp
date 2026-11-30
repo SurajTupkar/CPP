@@ -1,5 +1,5 @@
 /*
-Pair Sum
+Question 18 : Pair Sum
     -> Two pointer approach works when array is sorted 
     -> For an unsorted array, this logic is not directly valid.
     Complexity
@@ -10,8 +10,14 @@ Pair Sum
     
     Functions 
         1. pair_sum  : Brute Force
+            -> Time  : O(n^2)
+            -> Space : O(1)
         2. pair_sum1 : Brute Force
+            -> Time  : O(n^2)
+            -> Space : O(1)
         3. pair_sum2 : Two pointer Approach : valid only when array is sorted
+            -> Time  : O(n)
+            -> Space : O(1)
 
 */
 
