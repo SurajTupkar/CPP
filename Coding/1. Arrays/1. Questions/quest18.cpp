@@ -19,6 +19,10 @@ Question 18 : Pair Sum
             -> Time  : O(n)
             -> Space : O(1)
 
+Ways To solve this question
+    -> 1. Brute force like pair_sum and pair_sum1 function -> O(n^2)
+    -> 2. Two pointer approach (Array is sorted) -> O(n)
+    -> 3. unordered_map approach for Two Sum -> O(n)
 */
 
 #include "iostream"
