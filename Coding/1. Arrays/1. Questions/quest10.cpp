@@ -1,7 +1,6 @@
 /* Question 7 : Find the second largest (second_max) distinct element.
     This Logic Find Distinct Element in an array
     means when we have duplicate element in an array
-
     and if second largest element is not exist then this logic handle this case as well
 */
 
