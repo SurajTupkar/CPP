@@ -1,0 +1,1 @@
+ Any type of pointer will store 8 bytes of memory

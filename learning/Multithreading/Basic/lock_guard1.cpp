@@ -14,7 +14,7 @@ void book_ticket(int thread_num)
         cout<<"thread_id:"<<this_thread::get_id()<<endl;
         cout<<"thread number:"<<thread_num<<endl;
         ticket--;
-        cout<<"Ticket Pending:"<<ticket<<endl;
+        cout<<"Ticket available:"<<ticket<<endl;
     }
 }
 

@@ -1,0 +1,92 @@
+Level 1 – Basics (Warm-up)
+1. Find the largest element in an array.
+2. Find the smallest element in an array.
+3. Calculate the sum of all elements.
+4. Calculate the average of all elements.
+5. Count the number of even and odd elements.
+6. Search for a given element (Linear Search).
+7. Find the index of a given element.
+8. Reverse an array.
+9. Print an array in reverse order (without modifying it).
+10. Count the occurrences of a given element.
+11. Find the second largest element.
+12. Find the second smallest element.
+13. Check whether the array is sorted in ascending order.
+14. Find the maximum and minimum in a single traversal.
+15. Copy one array into another.
+
+
+Questions from lecture :
+
+1. Sum of all elements
+2. Find key in an array
+3. Reverse an array
+    -> 2 Approaches
+        -> 1. Reverse loop
+        -> 2. Swap
+4. swap alternate
+5. find unique element
+    -> 2 Approaches
+        -> 1. Duplicate element replace as 0
+        -> 2. XOR operator
+6. find duplicate element
+7. Intersection of array (same element from two array)
+8. Pair sum
+9. Triplet sum
+10. Sort 0's & 1's
+
+
+
+Arrays — Top 10
+Rank	Problem	                                        Priority
+1	    Two Sum	                                        ⭐⭐⭐
+2	    Maximum Subarray Sum — Kadane's Algorithm	    ⭐⭐⭐
+3	    Second Largest Element	                        ⭐⭐⭐
+4	    Move All Zeros to End	                        ⭐⭐⭐
+5	    Remove Duplicates from Sorted Array	            ⭐⭐⭐
+6	    Find Missing Number	                            ⭐⭐⭐
+7	    Find Duplicate Number	                        ⭐⭐⭐
+8	    Rotate Array by K Positions	                    ⭐⭐
+9	    Sort 0s, 1s and 2s	                            ⭐⭐⭐
+10	    Merge Two Sorted Arrays	                        ⭐⭐⭐
+
+
+
+
+Questions :
+
+1)  Find the largest element (max_element) in an array.
+2)  Find the smallest (Min_element) in an array.
+3)  Find the maximum and minimum in a single traversal.
+4)  Calculate the sum of all elements.
+    Calculate the average of all elements.
+    Count the number of even and odd elements.
+5)  Search for a given element (Linear Search).
+    Find the index of a given element.
+6)  Reverse an array
+        -> 1. Swap
+7)  Find the second largest (second_max) element.
+8)  Find the second smallest (second_min) element.
+        -> Logic Only valid when we have distinct element in an array (means no duplicate element)
+9)  Find the second smallest (second_min) distinct element.
+        -> Logic valid when we have duplicate element in an array but still we are finding distinct second_max
+        -> Also handle when second smallest element not present
+10) Find the second largest (second_max) distinct element.
+    This Logic Find Distinct Element in an array
+    means when we have duplicate element in an array
+    and if second largest element is not exist then this logic handle this case as well
+11) Check whether the array is sorted in ascending order.
+12) Check whether the array is sorted in descending order.
+13) Swap alternate
+14) Sort 0's 
+15) sort 0's and 1's
+16) sort 0's to start, end
+    but when i am moving 0's to start the element order is not preserving
+    so for that i need another vector where i can count no.of zeros in original vector and push this no.of 0's into the new vector and after that non-zeros element
+17) Find Unique_Element in an array -> only when elements are repeating twice and one unique_element
+    if repeating element count is 3 like 1 1 1 then it's not work then need to find frequence using frequency array
+
+    Condition	                                                    Approach
+    Every other element appears exactly twice	               XOR → O(n), O(1)
+    Elements can appear any number of times	              unordered_map → O(n) average, O(n) space
+18) 

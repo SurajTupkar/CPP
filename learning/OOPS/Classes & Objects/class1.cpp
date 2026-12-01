@@ -44,7 +44,8 @@ int main()
     cout<<"size of obj1:"<<sizeof(obj1)<<endl; // 1
     cout<<"address of obj: "<<&obj<<endl;
     cout<<"address of obj1:"<<&obj1<<endl;
-    cout<<sizeof(ptr)<<endl;
+    cout<<"size of object created by dynamically:"<<sizeof(*ptr)<<endl;
+    cout<<"address of object created by dynamically:"<<ptr<<endl;
 
 
 

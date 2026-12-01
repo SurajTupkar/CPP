@@ -41,7 +41,7 @@ Constructor
                 -> Constructor with taking argument in input
             -> 3. Copy
                 -> we can copy object from one to another
-    Characterstics
+    Characterstics :
         -> 1. Same name as a class name
         -> 2. No return type even void also
         -> 3. can be overload
@@ -103,6 +103,7 @@ int main()
     ptr->veh_name = "SIERA";
     cout<<ptr->veh_name<<endl;
 
+    // 
     vehicle obj2;
     obj2.veh_name = "SELTOS";
     vehicle obj3(obj2);

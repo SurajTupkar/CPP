@@ -1,5 +1,5 @@
 /*
-Question 2: Find Duplicate Elements Using map
+Question 3: Find Duplicate Elements Using map
 Problem: Given a vector, find all duplicate elements and print each duplicate only once, in ascending order.
 
 */

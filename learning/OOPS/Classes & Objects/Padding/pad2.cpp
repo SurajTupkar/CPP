@@ -1,3 +1,7 @@
+/*
+Examples of padding
+*/
+
 #include "iostream"
 using namespace std;
 

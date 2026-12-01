@@ -2,7 +2,7 @@
 constructor :
     -> It is a special member function of class that is automatically called when an object is created.
 
-    characteristics
+    Characteristics :
         1) Same name as the class
         2) No return type, not even void
         3) Automatically called when object is created
@@ -25,7 +25,8 @@ constructor :
         -> Both objects already exist and one is assigned to another → Copy Assignment
 
     Destructor
-        -> A destructor is a special member function that is automatically called when an object is destroyed. It is mainly used to release resources held by the object.
+        -> A destructor is a special member function that is automatically called when an object is destroyed. 
+        -> It is mainly used to release resources held by the object.
 */
 
 

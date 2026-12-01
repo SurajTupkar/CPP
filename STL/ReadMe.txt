@@ -1,6 +1,25 @@
 STL 
     -> 1. Containers
+        -> which stores elements
+            -> containers like
+                -> 1. vector
+                -> 2. map
+                -> 3. unordered_map
+                -> 4. set
+                -> 5. unordered_map
+                -> 6. stack
+                -> 7. queue
+                -> 8. priority_queue
+                -> 9. dequeu
+                -> 10.list
     -> 2. Algorithms
+        -> sort
+        -> find
+        -> count
+        -> min_elements
+        -> max_elements
+        -> accumulative
+        -> binary_search
     -> 3. Iterator
     -> 4. Functors
     

@@ -16,9 +16,7 @@ class vehicle
     {
         cout<<"move constructor called"<<endl;
     }
-
-
-
+    
 };
 
 int main()

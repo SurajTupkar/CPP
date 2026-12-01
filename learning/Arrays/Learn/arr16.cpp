@@ -22,10 +22,7 @@ int main()
     //     {
     //         end--;
     //     }
-    //     else{
-    //         swap(arr[start],arr[end]);
-    //     }
-    // }
+    //   
 
     // sorting like 1 1 1 1 0 0
 

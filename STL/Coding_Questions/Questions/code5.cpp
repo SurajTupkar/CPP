@@ -1,5 +1,5 @@
  /*
-Problem: Given a std::vector<int>, 
+Problem 5: Given a std::vector<int>, 
 remove all duplicate elements while keeping the original relative order of the remaining elements
 */
  
