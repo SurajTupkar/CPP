@@ -5,6 +5,7 @@ using namespace std;
 Padding :
     -> Unused bytes added by the compiler
     -> between data members or at the end of the class/struct
+    -> to satisfy the memory alignment requirements.
 
 Types
     -> Internal Padding
