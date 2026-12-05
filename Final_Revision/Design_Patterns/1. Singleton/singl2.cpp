@@ -1,19 +1,21 @@
 #include "iostream"
+#include "mutex"
 using namespace std;
 
 class singleton
 {
     singleton(){};
+    public:
     ~singleton(){};
 
     public:
-    singleton(singleton& obj)
-    {
-        cout<<"copy constructor called"<<endl;
-    }
+    singleton(singleton& obj) = delete;                          // delete copy constructor       
+    singleton& operator=(const singleton&) = delete;             // delete copy assignment operator
+    static mutex mtx;
     static singleton* instance;
     static singleton* getInstance()
     {
+        lock_guard<mutex> lock(mtx);
         if(instance == nullptr)
         {
             instance = new singleton();
@@ -23,6 +25,7 @@ class singleton
 
     static void deleteInstance()
     {
+        lock_guard<mutex> lock(mtx);
         if(instance !=nullptr)
         {
             delete instance;
@@ -32,11 +35,13 @@ class singleton
 
 };
 singleton* singleton::instance = nullptr;
+mutex singleton::mtx;
 
 int main()
 {
     singleton* ptr = singleton::getInstance();
     singleton* ptr1 = singleton::getInstance();
+   // singleton obj = *ptr;         // trying to create copy 
     if(ptr==ptr1)
     {
         cout<<"both objects are same"<<endl;
@@ -46,7 +51,18 @@ int main()
         cout<<"both objects are different"<<endl;
     }
 
-    // copy constructor
+    singleton& obj1 = *singleton::getInstance();
+    singleton& obj2 = *singleton::getInstance();
+  //  obj1=obj2;
+  //  *ptr=*ptr1;
+  //  cout<<&obj1<<endl;
+  //  cout<<&obj2<<endl;
+  //  cout<<ptr<<endl;
+  //  cout<<ptr<<endl;
+
+  
+
+
 
 
 
@@ -69,5 +85,7 @@ Interview Answer:
 
 "We delete the copy constructor in Singleton to prevent creating a new instance by copying an existing Singleton object. This helps maintain the single-instance restriction of the Singleton Design Pattern."
 
+
+"Copy assignment operator is called when we assign one existing object to another existing object. Unlike the copy constructor, it does not create a new object; it assigns values to an already existing object."
 
 */
