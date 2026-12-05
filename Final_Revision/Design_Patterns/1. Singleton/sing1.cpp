@@ -5,6 +5,7 @@ class singleton
 {
 
     public:
+    singleton(singleton& obj) = delete;
     static singleton* instance; // it will point to my object 
     static void deleteinstance()
     {
