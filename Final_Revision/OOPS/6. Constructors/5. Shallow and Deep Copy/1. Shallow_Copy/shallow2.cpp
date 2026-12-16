@@ -120,3 +120,25 @@ Modifying the data through one pointer affects the data observed through the oth
 
     return 0;
 }
+
+
+/*
+5. Important Difference: Normal Members vs Pointer Members
+
+      Normal data member	                    Pointer data member
+    Stores its value directly	              Stores a memory address
+    Member-wise copy copies its value	      Member-wise copy copies its address
+    Objects have independent values	          Objects may share the same dynamically allocated memory
+    Changing one object's value doesn't        Modifying shared memory affects both objects
+    affect the other	
+
+6. What We Have Learned So Far
+- Normal object copying.
+- Difference between normal data members and pointer members.
+- Dynamic memory allocation using new.
+- How pointers store memory addresses.
+- How the compiler-generated copy constructor works.
+- What shallow copy means.
+- Why modifying shared memory affects both objects.
+
+*/
