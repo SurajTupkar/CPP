@@ -44,13 +44,31 @@ int find_max(vector<int>&arr)
 
 }
 
+// Question 2: Find the Smallest Element in an Array
 
+int find_min(vector<int>&arr)
+{
+    int min = INT_MAX;
+    for(int i=0; i<arr.size(); i++)
+    {
+        if(arr[i]<min)
+        {
+            min = arr[i];
+        }
+    }
+    return min;
+}
 
 int main()
 {
     vector<int> arr = {10, 25, 5, 45, 30, 15};
     int max = find_max(arr);
     cout<<"max_element in an array:"<<max<<endl;
+
+    vector<int> arr1 = {25, 10, 45, 5, 30, 15};
+    int min = find_min(arr1);
+    cout<<"min_element in an array:"<<min<<endl;
+
 
 
 
