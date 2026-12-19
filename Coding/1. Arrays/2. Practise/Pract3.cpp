@@ -135,6 +135,99 @@ double find_avg(vector<int>&arr)
     return avg;
 }
 
+// Question 4.2: Count Even and Odd Elements
+
+pair<int,int>find_even_odd(vector<int>&arr)
+{
+    int even = 0; 
+    int odd = 0;
+
+    for(int i=0; i<arr.size(); i++)
+    {
+        if(arr[i]%2 == 0)
+        {
+            even++;
+        }
+        else
+        {
+            odd++;
+        }
+    }
+
+    return {even,odd};
+}
+
+
+/*
+Question 5.1: Linear Search
+Problem: Given an array and a target element, check whether the target element exists in the array using Linear Search.
+*/
+
+bool check_found(const vector<int>&arr, int target)
+{
+    for(int i=0; i < arr.size(); i++)
+    {
+        if(arr[i] == target)
+        {
+            return true;
+        }
+    }
+    return false;
+}
+
+
+/*
+Question 5.2: Find the Index of a Given Element
+Problem: Given an array and a target element, return the index where the target is present.
+*/
+
+int find_index(const vector<int>&arr,int target)
+{
+    for(int i=0; i<arr.size(); i++)
+    {
+        if(arr[i] == target)
+        {
+            return i;
+        }
+    }
+    return -1;
+}
+
+/*
+Question 6: Reverse an Array (Using Swap)
+Problem: Reverse the given array using swapping.
+*/
+
+
+void reverse_1(vector<int>arr)
+{
+    int start = 0;
+    int end = arr.size()-1;
+
+    while(start<end)
+    {
+        swap(arr[start],arr[end]);
+        start++;
+        end--;
+    }
+
+    for(int i=0; i<arr.size(); i++)
+    {
+        cout<<arr[i]<<" ";
+    }cout<<endl;
+}
+
+void reverse_2(vector<int>arr)
+{
+    for(int i=0,j=arr.size()-1; i<j; i++,j--)
+    {
+        swap(arr[i],arr[j]);
+    }
+    for(int i=0; i<arr.size(); i++)
+    {
+        cout<<arr[i]<<" ";
+    }cout<<endl;
+}
 
 int main()
 {
@@ -160,6 +253,41 @@ int main()
 
     vector<int> arr4 = {10, 20, 30, 40, 50, 60};
     cout<<"Average:"<<find_avg(arr4);
+    cout<<endl;
+
+    vector<int>arr5 = {10, 15, 20, 25, 30, 35, 40};
+    pair<int,int> p = find_even_odd(arr5);
+    cout<<"Even:"<<p.first<<endl;
+    cout<<"Odd:"<<p.second<<endl;
+
+    vector<int>arr6 = {10, 25, 30, 45, 50, 60};
+    int target = 45;
+    int target1 = 100;
+    bool flag = check_found(arr6,target1);
+    if(flag)
+    {
+        cout<<"Element Found"<<endl;
+    }
+    else
+    {
+        cout<<"Element Not Found"<<endl;
+    }
+
+    vector<int> arr7 = {10, 25, 30, 45, 50, 60};
+    int target2 = 45;
+    int target3 = 100;
+    int index = find_index(arr7,target3);
+    cout<<"Element present at index:"<<index<<endl;
+
+    vector<int> arr8 = {10, 20, 30, 40, 50};
+    reverse_1(arr8);
+    reverse_2(arr8);
+    
+
+
+
+
+
 
 
 
