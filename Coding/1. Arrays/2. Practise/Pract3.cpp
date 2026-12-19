@@ -82,6 +82,40 @@ pair<int,int> find_min_max(vector<int>&arr)
     return {max,min};
 }
 
+// Question 4: Sum, Average, Even and Odd Count
+
+struct elements
+{
+    float sum;
+    float avg;
+    int even;
+    int odd;
+};
+
+elements find_sum_avg_even_odd(vector<int>&arr)
+{
+    float sum = 0;
+    float avg = 0;
+    int even = 0;
+    int odd = 0;
+
+    for(int i=0; i<arr.size(); i++)
+    {
+        sum+=arr[i];
+        if(arr[i]%2==0)
+        {
+            even++;
+        }
+        else
+        {
+            odd++;
+        }
+    }
+    
+    avg = sum/arr.size();
+    return {sum,avg,even,odd};
+}
+
 int main()
 {
     vector<int> arr = {10, 25, 5, 45, 30, 15};
@@ -96,6 +130,15 @@ int main()
     pair<int,int> min_max = find_min_max(arr2);
     cout<<"maximum_element:"<<min_max.first<<endl;
     cout<<"minimum_element:"<<min_max.second<<endl;
+
+    vector<int>arr3 = {10, 20, 30, 40, 50};
+    elements obj = find_sum_avg_even_odd(arr3);
+    cout<<"sum:"<<obj.sum<<endl;
+    cout<<"avg:"<<obj.avg<<endl;
+    cout<<"even:"<<obj.even<<endl;
+    cout<<"odd:"<<obj.odd<<endl;
+
+
 
 
 }
