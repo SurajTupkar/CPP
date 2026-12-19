@@ -116,6 +116,26 @@ elements find_sum_avg_even_odd(vector<int>&arr)
     return {sum,avg,even,odd};
 }
 
+// Question 4.1: Calculate the average of all elements in an array.
+
+double find_avg(vector<int>&arr)
+{
+    double avg = 0;
+    double sum = 0; 
+    for(int i=0;i<arr.size(); i++)
+    {
+        sum+=arr[i];
+    }
+
+    if(!arr.empty())
+    {
+        avg = sum/arr.size();
+    }
+
+    return avg;
+}
+
+
 int main()
 {
     vector<int> arr = {10, 25, 5, 45, 30, 15};
@@ -137,6 +157,10 @@ int main()
     cout<<"avg:"<<obj.avg<<endl;
     cout<<"even:"<<obj.even<<endl;
     cout<<"odd:"<<obj.odd<<endl;
+
+    vector<int> arr4 = {10, 20, 30, 40, 50, 60};
+    cout<<"Average:"<<find_avg(arr4);
+
 
 
 
