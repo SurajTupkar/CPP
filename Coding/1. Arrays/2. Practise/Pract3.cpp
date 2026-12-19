@@ -59,6 +59,29 @@ int find_min(vector<int>&arr)
     return min;
 }
 
+// Question 3: Find Maximum and Minimum in a Single Traversal
+
+pair<int,int> find_min_max(vector<int>&arr)
+{
+    int min = INT_MAX;
+    int max = INT_MIN;
+
+    for(int i = 0; i<arr.size(); i++)
+    {
+        if(arr[i]>max)
+        {
+            max = arr[i];
+        }
+
+        if(arr[i]<min)
+        {
+            min = arr[i];
+        }
+    }
+
+    return {max,min};
+}
+
 int main()
 {
     vector<int> arr = {10, 25, 5, 45, 30, 15};
@@ -69,9 +92,10 @@ int main()
     int min = find_min(arr1);
     cout<<"min_element in an array:"<<min<<endl;
 
-
-
-
+    vector<int> arr2 = {10, 25, 5, 45, 30, 15};
+    pair<int,int> min_max = find_min_max(arr2);
+    cout<<"maximum_element:"<<min_max.first<<endl;
+    cout<<"minimum_element:"<<min_max.second<<endl;
 
 
 }
