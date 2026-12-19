@@ -1,0 +1,73 @@
+/*
+
+Question 1 : Find the largest element (max_element) in an array.  
+DONE
+
+Questions 2 : Find the smallest (Min_element) in an array.
+Question 3 : Find the maximum and minimum in a single traversal.
+Question 4 :
+4.1. Calculate the sum of all elements.
+4.2. Calculate the average of all elements.
+4.3. Count the number of even and odd elements.
+Question 5 :
+5.1 Search for a given element (Linear Search).
+5.2. Find the index of a given element.
+Question : 6 Reverse an array
+        -> 1. Swap
+Question 7 : Find the second largest (second_max) element.
+Question 8 : Find the second smallest (second_min) element.
+
+*/
+
+
+#include "iostream"
+#include "vector"
+#include <climits> // INT_MIN ke liye <climits> include karo.
+using namespace std;
+
+// Question 1 : Find the largest element (max_element) in an array.
+
+// Reason: By value pass karne par vector ki copy create hoti hai. Reference use karne se unnecessary copy avoid hoti hai.
+// Function ka naam findMax rakhna better hai, kyunki max_element STL algorithm ka bhi naam hai.
+
+int find_max(vector<int>&arr)
+{
+    int max = INT_MIN;
+    for(int i=0; i<arr.size();i++)
+    {
+        if(arr[i]>max)
+        {
+            max = arr[i];
+        }
+    }
+    return max;
+
+}
+
+
+
+int main()
+{
+    vector<int> arr = {10, 25, 5, 45, 30, 15};
+    int max = find_max(arr);
+    cout<<"max_element in an array:"<<max<<endl;
+
+
+
+
+
+}
+
+
+/*
+4. Interview Question
+Why do we initialize max with INT_MIN instead of 0?
+
+Example:
+arr = {-10, -20, -5, -30};
+
+Agar max = 0 initialize karoge, toh output incorrect aayega.
+
+Isliye INT_MIN use karte hai
+
+*/
