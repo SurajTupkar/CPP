@@ -10,12 +10,14 @@ mutex mtx;
 
 void book_ticket(int id)
 {
-    lock_guard<mutex> lock(mtx);
+    unique_lock<mutex> lock(mtx);
     if(ticket_available>0)
     {
         ticket_available--;
         cout<<"Ticket_booked by:"<<id<<" and thread_id:"<<this_thread::get_id()<<endl;
+     
     }
+    
     else
     {
         cout<<"Tickets already book, available ticket:"<<ticket_available<<" id:"<<id<<endl;
