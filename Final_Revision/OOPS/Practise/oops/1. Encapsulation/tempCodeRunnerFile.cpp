@@ -1,0 +1,1 @@
+ string name = obj.getveh_name();
