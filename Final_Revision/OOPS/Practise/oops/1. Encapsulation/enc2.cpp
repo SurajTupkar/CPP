@@ -10,6 +10,8 @@ Return Types and const
 using namespace std;
 
 // 1. Returning a string by value
+// - Returning by value (string): The function returns an independent string value. Modifying the received string does not affect the original data member.
+
 
 class vehicle
 {
