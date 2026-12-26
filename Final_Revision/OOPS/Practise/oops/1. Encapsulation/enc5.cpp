@@ -1,6 +1,25 @@
 /*
+4: Understanding const string& getName() const
+    -> Adding the second const makes the function constant
+    -> So The const member function cannot modify the object's ordinary (non-mutable) data members
 
+Why is the second const useful :
+    -> It guarantees that getName() won't modify the object's ordinary data members.
+    -> It allows us to call getName() using const objects
 
+    For example :
+        const Vehicle obj;
+        cout << obj.getName(); // Allowed
+    Without the second const, this call would produce a compilation error
+
+    Final understanding :
+
+    const string& getName() const
+
+    Part                         Meaning
+    const string          caller cannot modify the returned string through this reference
+    &                     Returns a reference to the original string
+    second const          Member function cannot modify the object's ordinary data members
 
 
 */
