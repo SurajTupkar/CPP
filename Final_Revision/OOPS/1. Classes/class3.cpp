@@ -4,8 +4,6 @@ size of empty class:
     -> because every object must have unique_address
     -> Even if the class containes no data members the compiler allocate 1 byte to maintain it's object identity
 
-
-
 */
 
 #include "iostream"
